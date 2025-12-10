@@ -75,7 +75,6 @@ function removeDuplicates(products) {
     const key = `${normalizedTitle}-${Math.round(product.price || 0)}`;
 
     if (seen.has(key)) return false;
-
     seen.add(key);
     return true;
   });

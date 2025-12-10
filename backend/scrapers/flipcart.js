@@ -308,5 +308,4 @@ async function searchFlipkartWithRetry(query, maxAttempts = 2) {
   }
   return [];
 }
-
 module.exports = { scrapeFlipkart, searchFlipkartWithRetry };

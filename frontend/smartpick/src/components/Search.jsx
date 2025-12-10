@@ -19,7 +19,7 @@ const Search = () => {
         behavior: "smooth",
       });
     }, 100);
-
+    
     try {
       const res = await fetch(
         `${API_BASE_URL}/search?q=${encodeURIComponent(query)}`
@@ -28,7 +28,7 @@ const Search = () => {
       setResults(data.results || []);
     } catch (err) {
       console.error("Error fetching products:", err);
-      alert("Failed to fetch products. Please check your backend.");
+      alert("Failed to fetch products.");
     }
 
     setLoading(false);
